@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "social_publisher"
+version = "0.1.0"
+description = "Fan one post out to many social platforms at once; the contract every *_manager speaks."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["social_publisher"]
+
+[tool.setuptools.package-dir]
+"social_publisher" = "."
